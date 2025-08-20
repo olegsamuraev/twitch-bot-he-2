@@ -1,0 +1,7 @@
+services:
+  - type: worker
+    name: twitch-bot
+    env: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python3 twitch_bot.py"
